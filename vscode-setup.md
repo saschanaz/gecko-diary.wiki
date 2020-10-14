@@ -2,4 +2,4 @@
 ./mach ide vscode
 ```
 
-And install [clangd VSCode extension](https://marketplace.visualstudio.com/items?itemName=llvm-vs-code-extensions.vscode-clangd).
+It automatically sets clangd configuration. Install [clangd VSCode extension](https://marketplace.visualstudio.com/items?itemName=llvm-vs-code-extensions.vscode-clangd) to make use of it.
