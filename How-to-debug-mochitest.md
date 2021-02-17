@@ -1,0 +1,1 @@
+`--debugger WinDbgX` is an option but it currently doesn't support subprocess debugging (because https://bugzilla.mozilla.org/show_bug.cgi?id=1693307) (and the subprocess debugging itself is not very easy to use). An easier option is to pass `--timeout 3600` and find the right process within your IDE.
