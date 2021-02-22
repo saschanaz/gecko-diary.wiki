@@ -1,1 +1,0 @@
-Run `./mach ide vscode` again and it will fix it.
