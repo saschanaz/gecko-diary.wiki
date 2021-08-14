@@ -1,7 +1,7 @@
 Try something like
 
 ```
-./mach static-analysis check --checks "-*, mozilla-can-run-script" editor/libeditor/ > output.txt
+./mach static-analysis check --checks="-*,mozilla-can-run-script" editor/libeditor/ > output.txt
 ```
 
 Note that sccache is not compatible with `static-analysis check`, but it's not useful anyway in COVID-19 era.
