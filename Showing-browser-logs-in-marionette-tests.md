@@ -1,0 +1,1 @@
+Do `./mach marionette-test --gecko-log - (args)` to show it to stdout. Otherwise it goes to `(source dir)/gecko.log` by default.
