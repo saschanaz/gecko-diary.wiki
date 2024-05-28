@@ -1,0 +1,1 @@
+Use `test_paths`, e.g. https://treeherder.mozilla.org/jobs?repo=mozilla-central&revision=5f32152690020a32702097b55f1b5c44804d0db4&test_paths=testing%2Fweb-platform%2Ftests%2Fnotifications
